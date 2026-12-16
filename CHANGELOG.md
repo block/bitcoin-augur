@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2] - 2026-12-15
+
+### Security
+* Bump Guava from 33.4.5-jre to 33.8.0-jre to pick up the fix for CVE-2026-102554 (uncontrolled memory allocation when deserializing compact collections)
+
 ## [0.2.1] - 2025-07-30
 
 ### Added
