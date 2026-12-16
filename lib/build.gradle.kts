@@ -38,19 +38,14 @@ java {
 }
 
 dependencies {
-    // This dependency is exported to consumers, that is to say found on their compile classpath.
-    api(libs.commons.math3)
-
-    // This dependency is used internally, and not exposed to consumers on their own compile classpath.
-    implementation(libs.guava)
+    // These dependencies are used internally, and not exposed to consumers on their own compile classpath.
+    implementation(libs.commons.math3)
     implementation(libs.viktor)
 
     // Testing dependencies
     testImplementation(kotlin("test"))
-    testImplementation(libs.junit.jupiter.engine)
-    testImplementation(libs.junit.jupiter.params)
-    testImplementation(libs.mockk)
 
+    testRuntimeOnly(libs.junit.jupiter.engine)
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 }
 

@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.3] - 2026-12-16
+
+### Changed
+* Remove the unused Guava dependency. Consumers no longer get Guava transitively from Augur.
+* Make commons-math3 an `implementation` dependency; it is only used internally and no public API exposes its types. Consumers that relied on reaching commons-math3 through Augur's compile classpath must declare it themselves.
+* Remove the unused mockk and junit-jupiter-params test dependencies, and move junit-jupiter-engine to the test runtime classpath.
+
 ## [0.3.2] - 2026-12-15
 
 ### Security
