@@ -2,6 +2,9 @@ name: Publish a release
 
 on: workflow_dispatch
 
+permissions:
+  contents: read
+
 env:
   TERM: dumb
 
